@@ -1,0 +1,84 @@
+{
+  "allow_submission": false,
+  "backup_interval_seconds": 900,
+  "early_stop": {
+    "failure_patience": 3,
+    "min_delta": 0.0001,
+    "patience": 3
+  },
+  "evolution": {
+    "cross_version_early_stop": false,
+    "max_l1_children": 5,
+    "max_proposals": 3,
+    "max_repairs": 2,
+    "min_valid_l2_children": 2
+  },
+  "initial": {
+    "strategy": "greedy",
+    "task_memory_ids": [],
+    "version": "V000"
+  },
+  "limits": {
+    "L1": {
+      "execution_seconds": 900,
+      "max_actions": 12,
+      "max_calls": 5,
+      "mode": "fresh_search",
+      "seconds": 2700,
+      "train_ratio": 0.3
+    },
+    "L2": {
+      "max_actions": 30,
+      "max_calls": 0,
+      "mode": "replay",
+      "seconds": 5400,
+      "train_ratio": 1.0
+    },
+    "calls": {
+      "meta": 30,
+      "task": 30,
+      "total": 60
+    },
+    "campaign_seconds": 43200
+  },
+  "memory": {
+    "bank": "expanded_v08",
+    "frozen": true,
+    "mode": "AUTO"
+  },
+  "models": {
+    "meta": {
+      "profile": "openrouter",
+      "model": "openai/gpt-6.2-sol",
+      "credential_env": "OPENROUTER_API_KEY",
+      "effort": "high",
+      "max_output_tokens": 32768,
+      "timeout": 600,
+      "thinking": false,
+      "max_price": {
+        "prompt": 2,
+        "completion": 10
+      }
+    },
+    "task": {
+      "profile": "deepseek_official",
+      "model": "deepseek-flash",
+      "credential_env": "DEEPSEEK_API_KEY",
+      "effort": null,
+      "max_output_tokens": 65536,
+      "timeout": 600,
+      "thinking": true,
+      "max_price": null
+    }
+  },
+  "parallelism": 1,
+  "policy": {
+    "max_scores_per_version_tier": 1,
+    "tie_epsilon": 1e-08
+  },
+  "preset": "formal",
+  "repeat": 1,
+  "schema_version": "9.3",
+  "seed": 42,
+  "task_id": "spooky-author-identification"
+}

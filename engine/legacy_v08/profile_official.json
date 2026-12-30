@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "backend": "langchain",
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com/v1",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "generation": {
+    "think": null,
+    "context": 131072,
+    "max_output_tokens": 65536,
+    "temperature": null,
+    "seed": null,
+    "model_timeout": 600
+  },
+  "capabilities": {
+    "context_window": 131072,
+    "parameter_map": {
+      "max_output_tokens": "max_tokens",
+      "temperature": null,
+      "seed": null,
+      "think": null
+    }
+  },
+  "provider_options": {
+    "extra_body": {
+      "thinking": {
+        "type": "enabled"
+      }
+    }
+  },
+  "max_retries": 0,
+  "pricing": null,
+  "configuration_note": "v07 output-budget experiment. max_tokens=65536 includes reasoning and final text. context/context_window=131072 are local parameter-validation bookkeeping, not a remote context-resizing parameter or an input truncation policy. Same official endpoint, model, thinking setting, timeouts, no implicit retries. Bank and Agent/checkpoint implementation identical to v06."
+}

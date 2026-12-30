@@ -1,0 +1,8 @@
+{
+  "preset": "formal",
+  "task_id": "leaf-classification",
+  "schema_version": "9.3",
+  "evolution": {
+    "max_l1_children": 5
+  }
+}

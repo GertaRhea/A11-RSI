@@ -1,0 +1,8 @@
+{
+  "preset": "offline",
+  "task_id": "jigsaw-toxic-comment-classification-challenge",
+  "schema_version": "9.3",
+  "evolution": {
+    "max_l1_children": 5
+  }
+}

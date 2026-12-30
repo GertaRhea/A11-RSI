@@ -1,0 +1,5 @@
+# Runtime: Python >=3.10 standard library for s2 controller/offline.
+# Production candidate libraries: exact lab lock in legacy_v08/requirements-linux-cp310.lock.
+# No implicit pip install. Use the already qualified environment.
+# Fixed local probe used scikit-learn==1.9.1 on Windows.
+# Real grader: installed archive mle-bench; local grade_csv/registry version must be verified.

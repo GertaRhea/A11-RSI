@@ -1,0 +1,2 @@
+# Python >=3.10 standard library only; no install/network needed for v09 fixture.
+# Legacy v08 locked Linux dependencies: legacy_v08/requirements-linux-cp310.lock.

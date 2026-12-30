@@ -1,0 +1,6 @@
+{
+  "evolution": {
+    "max_l1_children": 2
+  },
+  "preset": "smoke"
+}
